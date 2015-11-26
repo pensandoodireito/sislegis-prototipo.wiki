@@ -1,4 +1,4 @@
-# Esta é  wiki do sislegis-prototipo. 
+# Esta é a wiki do sislegis-prototipo. 
 Este protótipo serve apenas para validação pela gestão e guia para designers e desenvolvedores. Os componentes gerados atualmente não servem para aproveitamento de código no front-end, tão pouco para o back-end.
 Estes elementos atualmente são gerados pelo Software "Axure".
 
