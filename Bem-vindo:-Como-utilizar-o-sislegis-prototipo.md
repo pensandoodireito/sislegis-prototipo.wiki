@@ -1,6 +1,10 @@
 # Esta é a wiki do sislegis-prototipo. 
 Este protótipo serve apenas para validação pela gestão e guia para designers e desenvolvedores. Os componentes gerados atualmente não servem para aproveitamento de código no front-end, tão pouco para o back-end.
 Estes elementos atualmente são gerados pelo Software "Axure".
+Atualmente o link para acessar o protótipo navegável é:
+
+https://pensandoodireito.github.io/sislegis-prototipo/prototipo/
+
 
 ## Como criar/atualizar
 Para subir um protótipo novo, ou atualizar o existente, utilize a Branch (gh-pages), que é branch default para páginas estáticas do GitHub.
